@@ -103,7 +103,7 @@ Teen-Phone-Addiction-KNN/
 ├── requirements.txt
 │
 ├── notebooks/
-│   ├── Analisis_Awal_Teen_Phone_Addiction_GitHub.ipynb
+│   ├── Analisis_Awal_Teen_Phone_Addiction.ipynb
 │   └── Pemodelan_KNN_Teen_Phone_Addiction.ipynb
 │
 ├── data/
